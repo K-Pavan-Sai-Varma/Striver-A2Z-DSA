@@ -1,3 +1,7 @@
+# Approach: Adjacent Element Comparison
+# Time Complexity: O(N)
+# Space Complexity: O(1)
+
 def is_sorted(arr):
     is_sorted = True
     for x in range(len(arr)-1):
